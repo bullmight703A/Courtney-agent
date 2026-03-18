@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.12",
+    "lastTouchedAt": "2026-03-17T22:10:58.435Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-15T22:55:05.540Z",
+    "lastRunVersion": "2026.3.12",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "anthropic:default": {
+        "provider": "anthropic",
+        "mode": "token"
+      },
+      "ollama:default": {
+        "provider": "ollama",
+        "mode": "token"
+      },
+      "chutes:default": {
+        "provider": "chutes",
+        "mode": "token"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anthropic/claude-3-haiku-20240307"
+      },
+      "models": {
+        "ollama/qwen2.5:3b": {},
+        "chutes/Qwen/Qwen2.5-72B-Instruct": {}
+      }
+    },
+    "list": [
+      {
+        "id": "main"
+      },
+      {
+        "id": "princess",
+        "name": "princess",
+        "workspace": "C:\\Users\\kidaz\\.openclaw\\agents\\princess",
+        "agentDir": "C:\\Users\\kidaz\\.openclaw\\agents\\princess\\agent"
+      }
+    ]
+  },
+  "bindings": [
+    {
+      "type": "route",
+      "agentId": "princess",
+      "match": {
+        "channel": "telegram"
+      }
+    }
+  ],
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "open",
+      "botToken": "8634087643:AAGeCDHY9Jf7veXDzPRqRlXbH2XjZdqoONQ",
+      "allowFrom": [
+        "*"
+      ],
+      "groupPolicy": "open",
+      "streaming": "partial"
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "5334abce21afdc6e50e603bdfb26d70c45f1c3e97a946d7c"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Sensitive Credentials & API Keys
+credentials/
+.env
+auth-profiles.json
+*.json.bak*
+node.json
+openclaw.json.manual_bak
+
+# Local Session History & Memory
+sessions/
+logs/
+memory/
+*.log
+
+# Temporary / Backup Files
+scratch/
